@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EmergencyConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <h1>🚨 EmergencyConnect</h1>
+
+        <p>
+            Emergency Assistance and Nearby Healthcare Facility Finder
+        </p>
+
+    </header>
+
+
+    <!-- ================= EMERGENCY CONTACTS ================= -->
+
+    <section class="section">
+
+        <h2>🚨 Emergency Contacts</h2>
+
+        <p>
+            Quickly contact emergency services.
+        </p>
+
+
+        <div class="contact-container">
+
+            <a href="tel:108" class="contact-card">
+                <h3>🚑 Ambulance</h3>
+                <p>108</p>
+            </a>
+
+
+            <a href="tel:100" class="contact-card">
+                <h3>👮 Police</h3>
+                <p>100</p>
+            </a>
+
+
+            <a href="tel:101" class="contact-card">
+                <h3>🔥 Fire & Rescue</h3>
+                <p>101</p>
+            </a>
+
+
+            <a href="tel:181" class="contact-card">
+                <h3>👩 Women Helpline</h3>
+                <p>181</p>
+            </a>
+
+
+            <a href="tel:1098" class="contact-card">
+                <h3>👶 Child Helpline</h3>
+                <p>1098</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FIRST AID ================= -->
+
+    <section class="section">
+
+        <h2>🩹 First Aid</h2>
+
+        <p>
+            Basic first-aid information for common emergency situations.
+        </p>
+
+
+        <div class="first-aid-container">
+
+            <div class="aid-card">
+
+                <h3>🩸 Cuts and Bleeding</h3>
+
+                <p>
+                    Apply gentle pressure with a clean cloth or bandage
+                    to control bleeding.
+                </p>
+
+            </div>
+
+
+            <div class="aid-card">
+
+                <h3>🔥 Burns</h3>
+
+                <p>
+                    Cool the burned area with clean running water
+                    and avoid applying ice directly.
+                </p>
+
+            </div>
+
+
+            <div class="aid-card">
+
+                <h3>😵 Fainting</h3>
+
+                <p>
+                    Help the person lie down safely and keep the area
+                    clear for fresh air.
+                </p>
+
+            </div>
+
+
+            <div class="aid-card">
+
+                <h3>👃 Nose Bleeding</h3>
+
+                <p>
+                    Sit upright, lean slightly forward and gently
+                    pinch the nose.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEARBY FACILITIES ================= -->
+
+    <section class="section" id="facilities">
+
+        <h2>📍 Nearby Facilities</h2>
+
+        <h3>Find Nearby Healthcare Facilities</h3>
+
+        <p>
+            Find hospitals and healthcare facilities near your location.
+        </p>
+
+
+        <!-- SEARCH BOX -->
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchLocation"
+                placeholder="🔍 Enter city or area..."
+            >
+
+
+            <button
+                id="searchBtn"
+                type="button"
+            >
+                🔍 Search Facilities
+            </button>
+
+        </div>
+
+
+        <p class="or-text">
+            OR
+        </p>
+
+
+        <!-- USE MY LOCATION -->
+
+        <button
+            id="locationBtn"
+            type="button"
+            class="location-button"
+        >
+            📍 Use My Location
+        </button>
+
+
+        <!-- STATUS -->
+
+        <p id="locationStatus"></p>
+
+
+        <!-- RESULTS -->
+
+        <div id="facilityResults">
+
+            <p class="initial-message">
+                Search for a city or area, or use your current location
+                to find nearby healthcare facilities.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 EmergencyConnect | Web Technologies Project
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
